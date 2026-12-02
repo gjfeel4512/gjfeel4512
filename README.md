@@ -162,12 +162,19 @@
 
 <p align="center">
   <img
-    src="https://github-readme-stats.vercel.app/api?username=gjfeel4512&show_icons=true&hide_border=true&rank_icon=github&theme=transparent"
+    src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=gjfeel4512&theme=default"
     height="165"
   />
   <img
-    src="https://github-readme-stats.vercel.app/api/top-langs/?username=gjfeel4512&layout=compact&hide_border=true&theme=transparent"
+    src="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=gjfeel4512&theme=default"
     height="165"
+  />
+</p>
+
+<p align="center">
+  <img
+    src="https://ghchart.rshah.org/1d4ed8/gjfeel4512"
+    alt="contribution graph"
   />
 </p>
 

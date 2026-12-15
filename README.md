@@ -107,7 +107,7 @@
 > DART(전자공시) 데이터를 근거로 재무 수치를 조회·분석하는 Claude 툴콜링 Agent
 
 #### Agent / Financial Logic
-- 재무비율 계산, 업종 평균 대비 이상치 탐지(z-score), ROE 듀폰 분해 등 분석 도구 5종 구현
+- 재무비율 계산, 업종 평균 대비 이상치 탐지(z-score), ROE 듀폰 분해 등 분석 도구 4종 구현
 - AWS Bedrock(Claude)과 연동한 툴콜링 Agent 본체 설계 (`agent/` 31커밋 중 30커밋 담당)
 - Postgres 캐싱으로 DART 재조회 비용 절감, Airflow 배치 DAG로 파일럿 40개사 재무데이터 사전 적재
 

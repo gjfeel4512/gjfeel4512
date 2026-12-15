@@ -1,5 +1,5 @@
 <!-- Header -->
-![header](https://capsule-render.vercel.app/api?type=waving&color=0:1d4ed8,100:0ea5e9&height=200&section=header&text=Gamjung%20Pil&fontSize=48&fontColor=ffffff&animation=twinkling&desc=Data%20Engineering%20%7C%20Backend%20%7C%20Cloud&descSize=20&descAlignY=75)
+![header](https://capsule-render.vercel.app/api?type=waving&color=0:1d4ed8,100:0ea5e9&height=200&section=header&text=Gamjung%20Pil&fontSize=48&fontColor=ffffff&animation=twinkling&desc=Java%20Backend%20%7C%20Data%20Pipeline%20%7C%20Cloud&descSize=20&descAlignY=75)
 
 <br>
 
@@ -7,12 +7,12 @@
 
 <p align="center">
   <b>공공기관 재무·결산 시스템에서 "숫자가 왜 맞는지"를 다루던 경험을 바탕으로,</b><br>
-  <b>데이터가 신뢰할 수 있는 약속(계약)으로 흐르는 파이프라인을 설계하는 데이터 엔지니어를 지향합니다.</b>
+  <b>데이터 파이프라인으로 영역을 확장하는 Java 백엔드 개발자입니다.</b>
 </p>
 
 <br>
 
-3년 8개월간 공공 재무·결산 시스템(채권관리, 전력거래정산, 국가결산)을 Java/Spring으로 개발했고,
+3년 8개월간 공공 재무·결산 시스템(채권관리, 전력거래, 국가결산)을 Java/Spring으로 개발했고,
 지금은 **데이터 계약 설계, Airflow/Spark 파이프라인, AWS 인프라, AI Agent 개발**로 영역을 넓히고 있습니다.
 
 <p align="center">
@@ -74,11 +74,11 @@
 [![Repo](https://img.shields.io/badge/GitHub-smokestack--guard-181717?style=flat&logo=github)](https://github.com/SungChul23/smokestack-guard)
 
 > SK플래닛 AI 데이터 엔지니어 부트캠프 기업연계 최종 프로젝트 (5인 팀)
-> 미국 EPA·대만 CEMS·한국 TMS 데이터를 통합해, 배출 허용기준의 90%에 도달하기 60분 전 미리 경고합니다.
+> 대만 CEMS로 학습해 국내 TMS에 적용하며, 60분 안에 배출허용기준 90%에 닿을 굴뚝을 미리 경고합니다.
 > 저는 **데이터 계약·Silver·ML-ready(C파트)** 를 담당했습니다.
 
 #### Data Contract & Silver
-- 형식이 다른 3개 소스를 공통 9컬럼 + 소스별 컬럼 계약으로 통합, ML-ready 37컬럼 스키마 확정
+- 형식이 다른 데이터 소스를 공통 9컬럼 + 소스별 컬럼 계약으로 통합, ML-ready 37컬럼 스키마 확정
 - 원본 데이터 정렬 미지정으로 발생한 중복·누락을 발견해 재수집 → 분류 학습 가능 행 **+43.6%**
 - Apache Iceberg로 Silver 테이블을 원자적으로 교체(진행 중 재시작해도 반쪽 상태 노출 없음)
 
@@ -142,11 +142,13 @@
 
 | 기간 | 프로젝트 |
 |------|----------|
-| 2022.09 ~ 2022.12 | 충청남도교육청 교육연수 플랫폼 (프론트엔드 — WebSquare·Nexacro) |
+| 2022.09 ~ 2022.12 | 충청남도교육청 교육연수 플랫폼 (홈페이지 화면 개발 — Java·PostgreSQL·HTML/CSS) |
 | 2023.01 ~ 2023.08 | 한국자산관리공사 차세대 채권관리시스템 |
-| 2023.09 ~ 2024.07 | 전력거래시스템(MMS) 구축 사업 (DB 설계·회원관리·전력거래 업무) |
+| 2023.09 ~ 2024.07 | 전력거래시스템(MMS) 구축 사업 (회원관리·시장운영지원, 권한관리 DB 설계 지원) |
 | 2024.10 ~ 2025.07 | 국가결산보고서 개편시스템 구축 사업 |
-| 2025.08 ~ 2026.04 | 재정시스템 연계 기능개선·국가결산체계 개편 고도화 |
+| 2025.08 ~ 2025.11 | 한국재정정보원 재정시스템 연계 기능개선 |
+| 2026.01 | 한국주택금융공사 국가결산체계 개편 연계시스템 |
+| 2026.02 ~ 2026.04 | 농협중앙회 결산시스템 고도화 |
 
 ---
 
@@ -193,7 +195,7 @@
 </p>
 
 <p align="center">
-  <b>Data Engineering · Backend · Cloud</b>
+  <b>Backend · Data Engineering · Cloud</b>
 </p>
 
 <!-- Footer -->
